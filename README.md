@@ -1,1 +1,1 @@
-# how-influencer-campaign-results-are-presented-and-interpreted
+# How Influencer Campaign Results Are Presented and Interpreted
